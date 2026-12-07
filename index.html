@@ -21,6 +21,8 @@ a{color:inherit}
 h1,h2,h3{font-family:var(--head);line-height:1;letter-spacing:-.02em}
 
 /* progress + nav */
+
+ 
 .bar{position:fixed;inset:0 0 auto;height:3px;background:var(--red);transform:scaleX(0);transform-origin:left;z-index:30}
 @supports(animation-timeline:scroll()){.bar{animation:grow linear both;animation-timeline:scroll(root)}}
 @keyframes grow{to{transform:scaleX(1)}}
